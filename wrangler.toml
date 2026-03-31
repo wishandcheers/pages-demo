@@ -1,0 +1,9 @@
+name = "pages-demo"
+compatibility_date = "2026-03-01"
+
+# KV namespace for counter demo
+# 1. Create: npx wrangler kv namespace create COUNTER
+# 2. Uncomment and paste the ID:
+# [[kv_namespaces]]
+# binding = "COUNTER"
+# id = "<YOUR_KV_NAMESPACE_ID>"
